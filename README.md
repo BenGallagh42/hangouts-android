@@ -1,5 +1,7 @@
 # Hangouts: an Android contacts and SMS app
 
+[![CI](https://github.com/BenGallagh42/hangouts-android/actions/workflows/ci.yml/badge.svg)](https://github.com/BenGallagh42/hangouts-android/actions/workflows/ci.yml)
+
 A native Android app, written in Kotlin, for managing contacts and texting them. It works fully offline: contacts and conversations live in the app's own SQLite database, with no cloud backend and no third-party libraries.
 
 ## Features
@@ -95,3 +97,7 @@ Every screen extends `BaseActivity`, which pads its content view using `WindowIn
 ```
 
 Or open the project directly in Android Studio and run it on an emulator or device.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
